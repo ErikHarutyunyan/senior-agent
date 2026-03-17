@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head><title>Job Application</title></head>
+<body>
+<h2>Senior TypeScript Developer — Application</h2>
+<form id="job-form">
+  <p><label>Full Name: <input type="text" name="fullname" id="fullname"></label></p>
+  <p><label>Email: <input type="email" name="email" id="email"></label></p>
+  <p><label>Phone: <input type="tel" name="phone" id="phone"></label></p>
+  <p><label>Years of Experience: <input type="number" name="experience" id="experience"></label></p>
+  <p><label>LinkedIn: <input type="url" name="linkedin" id="linkedin"></label></p>
+  <p><label>Cover Letter:<br>
+    <textarea name="cover" id="cover" rows="5" cols="40"></textarea>
+  </label></p>
+  <p><button type="submit" id="submit-btn">Submit Application</button></p>
+</form>
+<div id="result" style="display:none; color:green;">
+  <h3>✅ Application Submitted Successfully!</h3>
+</div>
+<script>
+  document.getElementById('job-form').addEventListener('submit', function(e) {
+    e.preventDefault();
+    document.getElementById('job-form').style.display = 'none';
+    document.getElementById('result').style.display = 'block';
+  });
+</script>
+</body>
+</html>
